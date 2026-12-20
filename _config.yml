@@ -1,0 +1,22 @@
+# 사이트 기본 정보
+title: Junseo Oh
+description: Physics-based simulation and computer graphics
+url: https://pietis.github.io
+baseurl: ""
+timezone: Asia/Seoul
+lang: en
+
+# 프로필 사진: assets/images/에 넣고 경로를 적으세요. 비워두면 자리표시가 나옵니다.
+photo: "/assets/images/profile.jpg"
+
+# 링크: 비워둔 항목은 화면에 나오지 않습니다.
+links:
+  - { name: Email,   url: "" }   # 예: "mailto:me@example.com"
+  - { name: CV,      url: "" }   # 예: "/assets/cv.pdf"
+  - { name: Scholar, url: "" }
+  - { name: GitHub,  url: "https://github.com/pietis" }
+
+markdown: kramdown
+highlighter: rouge
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+exclude: [README.md, Gemfile, Gemfile.lock, vendor]

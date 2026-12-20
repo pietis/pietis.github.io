@@ -1,0 +1,8 @@
+{%- assign ext = include.src | split: "." | last | downcase -%}
+{%- if include.src == "" or include.src == nil -%}
+<div class="placeholder" aria-hidden="true">video / image</div>
+{%- elsif ext == "mp4" or ext == "webm" -%}
+<video src="{{ include.src | relative_url }}" autoplay muted loop playsinline {% if include.controls %}controls{% endif %} aria-label="{{ include.alt | strip_html | escape }}"></video>
+{%- else -%}
+<img src="{{ include.src | relative_url }}" alt="{{ include.alt | strip_html | escape }}" loading="lazy">
+{%- endif -%}

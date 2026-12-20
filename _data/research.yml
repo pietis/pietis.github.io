@@ -1,0 +1,21 @@
+# 연구 목록. 위에 적은 것이 먼저 나옵니다.
+# 지금은 모든 항목이 주석이라 화면에는 "Research" 제목만 나옵니다.
+# 항목을 보이게 하려면 그 항목 각 줄 앞의 "# "를 지우세요.
+# media: .mp4/.webm이면 자동 재생, .jpg/.png/.gif면 이미지. 비워두면 자리표시.
+# authors의 "Junseo Oh"는 자동으로 굵게 표시됩니다.
+
+# - title: "TODO: project title"
+#   media: ""
+#   authors: "Junseo Oh, TODO: co-authors"
+#   venue: "In progress"
+#   links:
+#     - { name: project page, url: "https://..." }
+#     - { name: arXiv, url: "https://..." }
+#   summary: "TODO: one-sentence summary"
+
+# - title: "Melting butter"
+#   media: ""
+#   authors: ""
+#   venue: "Houdini scene"
+#   links: []
+#   summary: "A melting simulation in which temperature is mapped to viscosity."

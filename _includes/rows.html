@@ -1,0 +1,3 @@
+<ul class="rows">{% for r in include.items %}
+  <li><span class="when">{{ r.when }}</span><span><strong>{{ r.what }}</strong><br>{{ r.where }}</span></li>{% endfor %}
+</ul>

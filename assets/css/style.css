@@ -1,0 +1,39 @@
+:root { --ink:#1c1c1c; --soft:#666; --link:#1a5fb4; --line:#e4e4e4; --fill:#f3f3f3; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:#fff; font:16px/1.6 Lato,"Helvetica Neue",Arial,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR","Noto Sans CJK KR",sans-serif; word-break:keep-all; overflow-wrap:break-word; }
+main, footer { max-width:800px; margin:0 auto; padding:0 20px; }
+main { padding-top:48px; }
+a { color:var(--link); text-decoration:none; }
+a:hover { text-decoration:underline; }
+a:focus-visible { outline:2px solid var(--link); outline-offset:2px; }
+h1 { font-size:32px; font-weight:500; line-height:1.25; margin:0 0 16px; }
+h2 { font-size:22px; font-weight:500; margin:48px 0 16px; }
+h3 { font-size:16px; font-weight:700; line-height:1.4; margin:0 0 2px; }
+p { margin:0 0 14px; }
+mark { background:#fff0a8; color:inherit; padding:0 3px; }
+img, video { max-width:100%; display:block; }
+
+.intro { display:grid; grid-template-columns:1fr 220px; gap:40px; align-items:center; }
+.links { margin:0; }
+.photo { width:220px; height:220px; border-radius:50%; object-fit:cover; }
+.placeholder { display:grid; place-items:center; background:var(--fill); color:var(--soft); font-size:14px; }
+
+.work { display:grid; grid-template-columns:200px 1fr; gap:24px; margin-bottom:28px; }
+.work.text-only { grid-template-columns:1fr; }
+.work p { margin:0; }
+.work .summary { margin-top:8px; }
+.thumb > * { width:100%; aspect-ratio:4/3; object-fit:cover; }
+
+.rows { list-style:none; margin:0; padding:0; }
+.rows li { display:grid; grid-template-columns:200px 1fr; gap:24px; margin-bottom:12px; }
+.when { color:var(--soft); }
+
+footer { color:var(--soft); font-size:14px; margin-top:64px; padding-bottom:40px; }
+
+@media (max-width:640px) {
+  main { padding-top:28px; }
+  .intro { grid-template-columns:1fr; gap:24px; }
+  .intro .photo { order:-1; width:150px; height:150px; }
+  .work { grid-template-columns:1fr; gap:12px; margin-bottom:36px; }
+  .rows li { grid-template-columns:1fr; gap:0; }
+}
