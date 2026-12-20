@@ -16,6 +16,12 @@
   when: "April 2026"
   summary: "Contributed by developing game-based and LIBERO-variant benchmarks to evaluate temporal context in VLA models w. maumAI."
 
+- title: "Cloth Simulation with Position Based Dynamics"
+  topic: "Physics Simulation"
+  tools: "C++, OpenGL"
+  when: "Mar 2024"
+  summary: "Implemented a cloth model based on Position Based Dynamics, which updates positions directly by projecting constraints instead of integrating forces."
+
 - title: "N-pendulum Simulation using 4th-order Runge-Kutta"
   topic: "Physics Simulation, Numerical Analysis"
   tools: "C++, SFML"
