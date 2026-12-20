@@ -26,7 +26,8 @@ img, video { max-width:100%; display:block; }
 
 .rows { list-style:none; margin:0; padding:0; }
 .rows li { display:grid; grid-template-columns:200px 1fr; gap:24px; margin-bottom:12px; }
-.when { color:var(--soft); }
+.when, .note { color:var(--soft); }
+h2 .when { font-size:16px; font-weight:400; }
 
 footer { color:var(--soft); font-size:14px; margin-top:64px; padding-bottom:40px; }
 

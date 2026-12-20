@@ -11,7 +11,7 @@ photo: "/assets/images/profile.jpg"
 
 # 링크: 비워둔 항목은 화면에 나오지 않습니다.
 links:
-  - { name: Email,   url: "" }   # 예: "mailto:me@example.com"
+  - { name: Email,   url: "mailto:ojs8879@snu.ac.kr" }   # 예: "mailto:me@example.com"
   - { name: CV,      url: "" }   # 예: "/assets/cv.pdf"
   - { name: Scholar, url: "" }
   - { name: GitHub,  url: "https://github.com/pietis" }

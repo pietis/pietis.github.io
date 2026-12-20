@@ -2,8 +2,10 @@
   where: 'solved.ac <a href="https://solved.ac/profile/ojs8879">ojs8879</a> (max rating 2602), Codeforces <a href="https://codeforces.com/profile/pieta">pieta</a> (max rating 1681)'
   when: "Sep 2024 – present"
 - what: "Executive Member, Liberal Arts Seminar"
-  where: "Managed club activities; coordinated weekly seminars and events. Seoul National University"
+  where: "Seoul National University"
+  note: "Managed club activities; coordinated weekly seminars and events."
   when: "Mar 2024 – present"
 - what: "SNU Quantum Research Team"
-  where: "Studied introduction to quantum computing and physics for quantum computing. Seoul National University"
+  where: "Seoul National University"
+  note: "Studied the foundations of quantum computing and its underlying physics."
   when: "Sep 2022 – Sep 2023"

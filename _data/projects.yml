@@ -14,7 +14,7 @@
 - title: "Benchmarks for Temporal Context in Vision-Language-Action Models"
   topic: "Robot Learning, Benchmarking"
   when: "Apr 2026"
-  summary: "Contributed by developing game-based and LIBERO-variant benchmarks to evaluate temporal context in VLA models w. maumAI."
+  summary: "Contributed by developing game-based and LIBERO-variant benchmarks to evaluate temporal context in VLA models with maum.ai."
 
 - title: "Cloth Simulation with Position Based Dynamics"
   topic: "Physics Simulation"
